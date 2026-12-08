@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Mpumalanga Citizen Portal</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <div class="notice">Unofficial student project for learning purposes. Not affiliated with the Mpumalanga Provincial Government.</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">Mpumalanga <span>Citizen Portal</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="departments.html">Departments</a>
+        <a href="about.html">About Mpumalanga</a>
+        <a href="help.html">Get Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">Services</h1>
+    <p class="page-lead">Browse by topic, or switch to eServices you can start online. Each card opens the official website.</p>
+
+    <form class="search-form" onsubmit="return false" style="margin-bottom: 20px;">
+      <input type="search" id="service-search" class="search-input" placeholder="Filter services..." aria-label="Filter services" style="border: 1px solid #c8ccd4;">
+    </form>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="topics">Topics</button>
+      <button class="tab" data-tab="eservices">eServices</button>
+    </div>
+
+    <div class="grid" data-panel="topics">
+      <a class="card" href="https://www.dha.gov.za" target="_blank" rel="noopener">
+        <span class="icon">&#128220;</span>
+        <h3>Birth, marriage and death</h3>
+        <p>Register a birth, marriage or death and request certificates at Home Affairs.</p>
+      </a>
+      <a class="card" href="https://www.sassa.gov.za" target="_blank" rel="noopener">
+        <span class="icon">&#128176;</span>
+        <h3>Social grants</h3>
+        <p>Child support, older persons, disability and foster child grants from SASSA.</p>
+      </a>
+      <a class="card" href="https://www.education.gov.za" target="_blank" rel="noopener">
+        <span class="icon">&#127891;</span>
+        <h3>Education and learning</h3>
+        <p>School admissions, matric results and adult education.</p>
+      </a>
+      <a class="card" href="https://www.health.gov.za" target="_blank" rel="noopener">
+        <span class="icon">&#127973;</span>
+        <h3>Health</h3>
+        <p>Clinics, hospitals, vaccinations and health programmes.</p>
+      </a>
+      <a class="card" href="https://www.labour.gov.za" target="_blank" rel="noopener">
+        <span class="icon">&#128188;</span>
+        <h3>Jobs and unemployment</h3>
+        <p>Job seeker registration and UIF claims.</p>
+      </a>
+      <a class="card" href="https://www.sanparks.org" target="_blank" rel="noopener">
+        <span class="icon">&#129409;</span>
+        <h3>Tourism and nature</h3>
+        <p>National parks, nature reserves and places to visit.</p>
+      </a>
+    </div>
+
+    <div class="grid hidden" data-panel="eservices">
+      <a class="card" href="https://www.dha.gov.za" target="_blank" rel="noopener">
+        <span class="icon">&#129706;</span>
+        <h3>Smart ID and passports</h3>
+        <p>Book an appointment for a smart ID card or passport.</p>
+      </a>
+      <a class="card" href="https://www.natis.gov.za" target="_blank" rel="noopener">
+        <span class="icon">&#128663;</span>
+        <h3>Driver's licence and vehicles</h3>
+        <p>Book learner's and driver's licence tests and renew vehicle licences.</p>
+      </a>
+      <a class="card" href="https://www.sars.gov.za" target="_blank" rel="noopener">
+        <span class="icon">&#129534;</span>
+        <h3>Tax returns</h3>
+        <p>File your income tax return with SARS eFiling.</p>
+      </a>
+      <a class="card" href="https://www.nsfas.org.za" target="_blank" rel="noopener">
+        <span class="icon">&#128218;</span>
+        <h3>Student funding</h3>
+        <p>Apply for NSFAS funding for university and TVET college.</p>
+      </a>
+    </div>
+
+    <p id="no-results" class="empty-state hidden">No services match your search.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">Student project by Llewellyn Ngwenya &middot; Belgium Campus &middot; <a href="https://www.mpumalanga.gov.za" target="_blank" rel="noopener">Official provincial website</a></div>
+  </footer>
+</body>
+</html>

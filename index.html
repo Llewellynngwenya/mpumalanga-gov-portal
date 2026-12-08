@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mpumalanga Citizen Portal | Student Project</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <div class="notice">Unofficial student project for learning purposes. Not affiliated with the Mpumalanga Provincial Government.</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">Mpumalanga <span>Citizen Portal</span></a>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="departments.html">Departments</a>
+        <a href="about.html">About Mpumalanga</a>
+        <a href="help.html">Get Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h1>Services for the people of Mpumalanga</h1>
+    <p>Find government services, departments and support in one place.</p>
+    <form class="search-form" action="services.html" method="get">
+      <input type="search" name="q" class="search-input" placeholder="Search services, e.g. grants, ID, licence" aria-label="Search services">
+      <button type="submit" class="btn">Search</button>
+    </form>
+  </div>
+
+  <main>
+    <section>
+      <h2>News and highlights</h2>
+      <div class="slideshow">
+        <div class="slideshow-container" id="slideshow-container">
+          <div class="slide slide-1">
+            <h3>Visit the Kruger National Park</h3>
+            <p>The southern half of the Kruger National Park lies in Mpumalanga, home to the Big Five and hundreds of bird species.</p>
+          </div>
+          <div class="slide slide-2">
+            <h3>Apply for student funding</h3>
+            <p>Planning to study after matric? Find out how to apply for NSFAS funding and bursaries on the Get Help page.</p>
+          </div>
+          <div class="slide slide-3">
+            <h3>Drive the Panorama Route</h3>
+            <p>See God's Window, Bourke's Luck Potholes and the Blyde River Canyon, one of the largest canyons in the world.</p>
+          </div>
+        </div>
+        <div class="slideshow-buttons">
+          <button class="prev" aria-label="Previous slide">&#10094;</button>
+          <button class="next" aria-label="Next slide">&#10095;</button>
+        </div>
+      </div>
+      <div class="slideshow-dots">
+        <button class="dot" aria-label="Slide 1"></button>
+        <button class="dot" aria-label="Slide 2"></button>
+        <button class="dot" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Popular services</h2>
+      <div class="grid">
+        <a class="card" href="services.html?q=grant">
+          <span class="icon">&#128176;</span>
+          <h3>Social grants</h3>
+          <p>Child support, older persons and disability grants.</p>
+        </a>
+        <a class="card" href="services.html?q=ID">
+          <span class="icon">&#129706;</span>
+          <h3>IDs and certificates</h3>
+          <p>Smart ID cards, birth, marriage and death certificates.</p>
+        </a>
+        <a class="card" href="services.html?q=licence">
+          <span class="icon">&#128663;</span>
+          <h3>Driving and vehicles</h3>
+          <p>Learner's and driver's licences, vehicle licence renewals.</p>
+        </a>
+        <a class="card" href="services.html?q=school">
+          <span class="icon">&#127891;</span>
+          <h3>Education</h3>
+          <p>School admissions, matric results and student funding.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h3>About this site</h3>
+        <p>A front-end practice project built with HTML, CSS and JavaScript. Service links point to official national government websites.</p>
+      </div>
+      <div>
+        <h3>Official websites</h3>
+        <p><a href="https://www.mpumalanga.gov.za" target="_blank" rel="noopener">Mpumalanga Provincial Government</a></p>
+        <p><a href="https://www.gov.za" target="_blank" rel="noopener">South African Government</a></p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <p><a href="services.html">All services</a></p>
+        <p><a href="departments.html">Provincial departments</a></p>
+        <p><a href="help.html">Get help</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">Student project by Llewellyn Ngwenya &middot; Belgium Campus</div>
+  </footer>
+</body>
+</html>

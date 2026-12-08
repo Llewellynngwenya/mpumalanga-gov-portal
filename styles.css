@@ -1,0 +1,293 @@
+/* Mpumalanga Citizen Portal - student project stylesheet */
+:root {
+  --navy: #0d3b66;
+  --navy-dark: #082a4a;
+  --gold: #f4a259;
+  --gold-dark: #e07a1f;
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --text: #2b2d33;
+  --muted: #5d6472;
+  --radius: 10px;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { color: var(--navy); }
+
+/* Disclaimer bar */
+.notice {
+  background: #fff4e0;
+  color: #7a4b00;
+  text-align: center;
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+/* Header and navigation */
+.site-header {
+  background: var(--navy);
+  color: #fff;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+.brand span { color: var(--gold); }
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.nav a:hover,
+.nav a.active { background: rgba(255, 255, 255, 0.15); }
+
+/* Hero with search */
+.hero {
+  position: relative;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background: url("images/hero-sunset.png") center / cover no-repeat;
+  padding: 40px 20px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.hero > * { position: relative; }
+
+.hero h1 { margin: 0 0 8px; font-size: 34px; }
+.hero p { margin: 0 0 20px; font-size: 18px; }
+
+.search-form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  font-size: 16px;
+  color: #fff;
+  background: var(--gold-dark);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.btn:hover { background: #c4630f; }
+
+/* Page layout */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px 50px;
+}
+
+.page-title { margin: 0 0 6px; color: var(--navy); }
+.page-lead { margin: 0 0 24px; color: var(--muted); }
+
+section { margin-bottom: 40px; }
+
+section h2 { color: var(--navy); margin-bottom: 16px; }
+
+/* Card grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-decoration: none;
+  color: var(--text);
+  border-top: 4px solid var(--gold);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+a.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+}
+
+.card h3 { margin: 0 0 8px; color: var(--navy); }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.card .icon { font-size: 30px; display: block; margin-bottom: 8px; }
+
+/* Slideshow */
+.slideshow {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: var(--card);
+}
+
+.slideshow-container {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  padding: 40px 70px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+}
+
+.slide h3 { margin: 0 0 10px; font-size: 26px; }
+.slide p { margin: 0; font-size: 17px; max-width: 700px; }
+
+.slide-1 { background: linear-gradient(135deg, #2d6a4f, #74a57f); }
+.slide-2 { background: linear-gradient(135deg, #0d3b66, #3a7ca5); }
+.slide-3 { background: linear-gradient(135deg, #9c4a1a, #e07a1f); }
+
+.slideshow-buttons button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.slideshow-buttons .prev { left: 12px; }
+.slideshow-buttons .next { right: 12px; }
+
+.slideshow-dots { text-align: center; margin-top: 12px; }
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  background: #c8ccd4;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+}
+
+.dot.active { background: var(--gold-dark); }
+
+/* Tabs on the services page */
+.tabs { display: flex; gap: 8px; margin-bottom: 20px; }
+
+.tab {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: 2px solid var(--navy);
+  background: #fff;
+  color: var(--navy);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tab.active { background: var(--navy); color: #fff; }
+
+.hidden { display: none; }
+
+.empty-state { color: var(--muted); font-style: italic; }
+
+/* Footer */
+.site-footer {
+  background: var(--navy-dark);
+  color: #dfe6ee;
+  font-size: 14px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.site-footer h3 {
+  color: #fff;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.site-footer a { color: #dfe6ee; }
+
+.footer-bottom {
+  text-align: center;
+  padding: 12px;
+  background: #051d33;
+}
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 26px; }
+  .slide { padding: 30px 50px; }
+  .search-form { flex-direction: column; }
+}
